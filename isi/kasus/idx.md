@@ -44,13 +44,13 @@ dibandingkan tanpa pembelaan.
 
 ## Keadaan mesin
 
-Diperiksa 19 Nov 2026 dari state skrip di server.
+Diperiksa 5 Des 2026 dari state skrip di server.
 
 | bagian | keadaan |
 | --- | --- |
 | job terjadwal hari bursa | 16 aktif |
-| emiten ter-cache | 625 |
-| hasil audit gerbang halal | 115 lolos · 8 ditolak · 8 perlu dicek |
+| emiten ter-cache | 627 |
+| hasil audit gerbang halal | 242 lolos · 0 haram · 11 perlu dicek |
 | kandidat ditolak (contoh terakhir) | 7 dari 25 |
 | intervensi manusia | 0 |
 

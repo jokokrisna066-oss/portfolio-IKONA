@@ -55,9 +55,9 @@ landing page pada umumnya, jangan dilakukan** — meski terlihat lebih "modern".
 
 ## Sebelum mengirim tautan ke siapa pun
 
-- [ ] Nomor WhatsApp sudah nomor asli (cari `62XXXXXXXXXX` — ada 5 tempat)
-- [ ] Alamat email sudah alamat asli (cari `halo@ikona.dev`)
-- [ ] `rel="canonical"` menunjuk domain yang benar (sekarang `ikona.dev`)
+- [x] Nomor WhatsApp sudah nomor asli — `6281332725004` (di `index.html` & `tpl/artikel.html`; tersebar ke semua halaman saat `build.py` dijalankan)
+- [x] Alamat email sudah alamat asli — `ubaidillahmitro@gmail.com`
+- [ ] `rel="canonical"` menunjuk domain yang benar (masih `ikona.dev`, dipakai juga oleh `og:image` — ganti di `index.html` + `tpl/artikel.html` bila domain berbeda)
 - [ ] Kartu pratinjau `og.png` masih cocok dengan hero di `index.html`
 
 ## Menyunting
